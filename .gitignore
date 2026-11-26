@@ -1,0 +1,7 @@
+*.log
+*.dat
+*.state
+*.save*
+*.bak
+*.tmp
+backup/
